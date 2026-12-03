@@ -1,13 +1,14 @@
 # mishkat-quran-audio
 
-Mişkat uygulaması için **âyet sesi aynası**. Ses dosyaları
-[everyayah.com](https://everyayah.com) üzerinden alınır, 250 âyetlik
-zip paketleri hâlinde **Releases**'te yayınlanır. Uygulama toplu indirmede önce
-buradaki paketleri dener; paket yoksa everyayah'tan âyet âyet iner.
+Mişkat uygulaması için **âyet sesi aynası**. Ses dosyaları katalogdaki
+kaynaktan ([everyayah.com](https://everyayah.com) ve Diyanet arşivi) alınır,
+250 âyetlik zip paketleri hâlinde **Releases**'te yayınlanır. Uygulama
+toplu indirmede önce buradaki paketleri dener; paket yoksa kaynaktan âyet âyet
+iner.
 
 | | |
 |---|---|
-| Kâri sayısı | 9 |
+| Kâri sayısı | 14 |
 | Paket boyu | 250 âyet (~47 MB) |
 | Paket adı | `<kari>-pNN.zip` (`v1` etiketi) |
 | Dosya adı (zip içinde) | `SSSAAA.mp3` |
